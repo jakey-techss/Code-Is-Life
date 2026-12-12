@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f7f2">
+
+  <title>Admin Login | CODE IS LIFE</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nunito+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="login.css">
+  <script src="login.js" defer></script>
+</head>
+
+<body>
+  <header class="login-header">
+    <a href="../index.html" class="logo">
+      CODE IS LIFE<span>.</span>
+    </a>
+
+    <a href="../index.html" class="back-link">
+      <span aria-hidden="true">←</span> Back to portfolio
+    </a>
+  </header>
+
+  <main class="login-main">
+    <section class="login-card" aria-labelledby="login-title">
+
+      <div class="login-decoration" aria-hidden="true">
+        <span class="decoration-dot dot-one"></span>
+        <span class="decoration-dot dot-two"></span>
+        <span class="decoration-dot dot-three"></span>
+        <span class="decoration-star">✳</span>
+      </div>
+
+      <div class="login-content">
+        <div class="admin-label">
+          <span class="status-dot"></span>
+          PRIVATE AREA
+        </div>
+
+        <div class="login-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 3L19 6V11C19 15.5 16 19.5 12 21C8 19.5 5 15.5 5 11V6L12 3Z"
+              stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="M9 12L11 14L15 10"
+              stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+
+        <p class="eyebrow">GOOD TO SEE YOU AGAIN</p>
+
+        <h1 id="login-title">
+          Welcome<br>
+          <span>back.</span>
+        </h1>
+
+        <p class="login-description">
+          Sign in to access your portfolio workspace and manage what's happening behind the scenes.
+        </p>
+
+        <form id="login-form">
+          <div class="form-group">
+            <label for="email">Email address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="you@example.com"
+              autocomplete="username"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <div class="password-label">
+              <label for="password">Password</label>
+            </div>
+
+            <div class="password-wrapper">
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+                required
+              >
+
+              <button
+                type="button"
+                class="password-toggle"
+                id="password-toggle"
+                aria-label="Show password"
+                aria-pressed="false"
+              >
+                Show
+              </button>
+            </div>
+          </div>
+
+          <div class="form-options">
+            <label class="remember-option">
+              <input type="checkbox" name="remember">
+              <span>Remember this device</span>
+            </label>
+          </div>
+
+          <button type="submit" class="login-button">
+            <span>Sign in to dashboard</span>
+            <span aria-hidden="true">↗</span>
+          </button>
+
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="login-divider">
+          <span></span>
+          <p>JUST KEEP BUILDING</p>
+          <span></span>
+        </div>
+
+        <p class="login-footer">
+          Not the admin? <a href="../index.html">Head back home</a>.
+        </p>
+      </div>
+    </section>
+
+    <div class="login-bottom">
+      <p>DESIGNED & BUILT WITH <span>♥</span> AND A LOT OF CODE.</p>
+      <p>© <span id="current-year"></span> CODE IS LIFE</p>
+    </div>
+  </main>
+</body>
+</html>
